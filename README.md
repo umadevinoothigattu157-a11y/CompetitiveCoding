@@ -359,6 +359,16 @@ My daily coding solutions from GFG, LeetCode, CodeChef and Codeforces.
 - **LeetCode:**
   -minimum score by changing two elements
 
+    ### November 28, 2026
+- **GFG:** —
+- **CodeChef:**
+  - The Last Levels
+- **Codeforces:**
+  - Expression
+- **LeetCode:**
+  -maximum number of items from sale 2
+  
+
 
 
 
