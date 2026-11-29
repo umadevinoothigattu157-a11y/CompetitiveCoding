@@ -367,6 +367,15 @@ My daily coding solutions from GFG, LeetCode, CodeChef and Codeforces.
   - Expression
 - **LeetCode:**
   -maximum number of items from sale 2
+
+      ### November 29, 2026
+- **GFG:** —
+- **CodeChef:**
+  - Black jack
+- **Codeforces:**
+  - insomnia Cure
+- **LeetCode:**
+  -find the mirror exception
   
 
 
