@@ -368,7 +368,7 @@ My daily coding solutions from GFG, LeetCode, CodeChef and Codeforces.
 - **LeetCode:**
   -maximum number of items from sale 2
 
-      ### November 29, 2026
+  ### November 29, 2026
 - **GFG:** —
 - **CodeChef:**
   - Black jack
@@ -376,6 +376,18 @@ My daily coding solutions from GFG, LeetCode, CodeChef and Codeforces.
   - insomnia Cure
 - **LeetCode:**
   -find the mirror exception
+
+  ### November 30, 2026
+- **GFG:** —
+- **CodeChef:**
+  - ferris wheels rides
+  - fixed vowel permutations
+- **Codeforces:**
+  - Anton and polyhedrons
+- **LeetCode:**
+  -Binary Tree Inorder Traversal
+
+  
   
 
 
